@@ -1,2 +1,1 @@
-# Astro
-a astrologer website 
+WORDLE GAME
